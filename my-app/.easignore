@@ -1,0 +1,71 @@
+# What NOT to upload to EAS Build.
+#
+# IMPORTANT: this file *replaces* .gitignore for EAS uploads — it does not add
+# to it. Everything .gitignore excludes must therefore be repeated here, or it
+# gets uploaded. node_modules in particular: EAS installs dependencies itself
+# from the lockfile, and uploading them would turn a 12 MB tarball into
+# hundreds of megabytes.
+#
+# The point of this file is upload size. On a mobile connection the tarball
+# upload is the most failure-prone step of a build — a DNS blip or a stalled
+# link part-way through fails the whole thing — so anything the Android build
+# does not read is worth leaving out.
+
+# ---- everything from .gitignore ----
+node_modules/
+
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+.metro-health-check*
+
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+.DS_Store
+*.pem
+
+.env
+.env*.local
+
+.expo-export-check/
+
+*.tsbuildinfo
+
+/ios
+/android
+
+# ---- additionally excluded from builds ----
+
+# Repository history. The build only needs the working tree, and this is a
+# third of the upload on its own.
+.git/
+
+# Database migrations and Edge Functions. Deployed with the Supabase CLI, never
+# read by the app bundle.
+#
+# The leading slash matters: a bare `supabase/` would also match
+# src/lib/supabase/, which the app very much does need.
+/supabase/
+
+# Local helper scripts (EAS env push, etc.) — developer tooling, not app code.
+/scripts/
+
+# Documentation.
+*.md
+
+# Local logs — device logcat dumps and typecheck output. errands-log.txt alone
+# is ~45 MB, larger than the rest of the upload put together.
+*.log
+errands-log.txt

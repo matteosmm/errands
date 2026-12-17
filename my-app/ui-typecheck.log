@@ -1,0 +1,122 @@
+
+> errands@1.0.0 typecheck
+> tsc --noEmit
+
+src/app/laundry/[id].tsx(123,20): error TS2322: Type '{ loading: boolean; }' is not assignable to type 'IntrinsicAttributes & ScreenProps'.
+  Property 'loading' does not exist on type 'IntrinsicAttributes & ScreenProps'.
+src/app/laundry/[id].tsx(133,13): error TS2322: Type '{ children: Element; loading: boolean; }' is not assignable to type 'IntrinsicAttributes & ScreenProps'.
+  Property 'loading' does not exist on type 'IntrinsicAttributes & ScreenProps'.
+src/app/laundry/[id].tsx(143,45): error TS17001: JSX elements cannot have multiple attributes with the same name.
+src/app/laundry/[id].tsx(159,17): error TS2322: Type '{ label: string; variant: string; color: string; }' is not assignable to type 'IntrinsicAttributes & BadgeProps'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & BadgeProps'.
+src/app/laundry/[id].tsx(182,69): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/[id].tsx(190,69): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/[id].tsx(200,17): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/[id].tsx(225,17): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/[id].tsx(229,67): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/[id].tsx(238,63): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/[id].tsx(248,65): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/[id].tsx(259,79): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/[id].tsx(273,19): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/[id].tsx(277,69): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/[id].tsx(287,67): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/[id].tsx(298,67): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/[id].tsx(313,19): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/[id].tsx(322,17): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/[id].tsx(346,19): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/[id].tsx(347,19): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/[id].tsx(356,19): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/[id].tsx(392,15): error TS2322: Type '"large"' is not assignable to type 'Size | undefined'.
+src/app/laundry/[id].tsx(400,15): error TS2820: Type '"outlined"' is not assignable to type 'Variant | undefined'. Did you mean '"outline"'?
+src/app/laundry/_layout.tsx(13,33): error TS2339: Property 'text' does not exist on type 'ThemeColors'.
+src/app/laundry/driver.tsx(128,17): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver.tsx(133,34): error TS2322: Type '{ label: string; variant: string; color: any; }' is not assignable to type 'IntrinsicAttributes & BadgeProps'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & BadgeProps'.
+src/app/laundry/driver.tsx(133,65): error TS2339: Property 'success' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver.tsx(138,65): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver.tsx(144,61): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver.tsx(149,63): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver.tsx(154,65): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver.tsx(165,11): error TS2820: Type '"outlined"' is not assignable to type 'Variant | undefined'. Did you mean '"outline"'?
+src/app/laundry/driver.tsx(166,11): error TS2322: Type '"small"' is not assignable to type 'Size | undefined'.
+src/app/laundry/driver.tsx(173,11): error TS2322: Type '"small"' is not assignable to type 'Size | undefined'.
+src/app/laundry/driver.tsx(198,15): error TS2322: Type '{ label: string; variant: string; color: string; }' is not assignable to type 'IntrinsicAttributes & BadgeProps'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & BadgeProps'.
+src/app/laundry/driver.tsx(205,69): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver.tsx(211,65): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver.tsx(222,66): error TS2339: Property 'accent' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver.tsx(258,23): error TS2339: Property 'textMuted' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver.tsx(260,13): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver.tsx(281,21): error TS2820: Type '"title2"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver.tsx(290,21): error TS2820: Type '"title2"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver.tsx(297,21): error TS2820: Type '"title2"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver.tsx(304,21): error TS2820: Type '"title2"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver.tsx(317,9): error TS2322: Type '{ options: string[]; selectedIndex: number; onIndexChange: (index: any) => void; }' is not assignable to type 'IntrinsicAttributes & SegmentedControlProps<string>'.
+  Property 'options' does not exist on type 'IntrinsicAttributes & SegmentedControlProps<string>'.
+src/app/laundry/driver.tsx(321,25): error TS7006: Parameter 'index' implicitly has an 'any' type.
+src/app/laundry/driver.tsx(343,13): error TS2322: Type '{ children: Element; loading: boolean; title: string; }' is not assignable to type 'IntrinsicAttributes & ScreenProps'.
+  Property 'loading' does not exist on type 'IntrinsicAttributes & ScreenProps'.
+src/app/laundry/driver/[id].tsx(125,17): error TS2304: Cannot find name 'Platform'.
+src/app/laundry/driver/[id].tsx(136,20): error TS2322: Type '{ loading: boolean; }' is not assignable to type 'IntrinsicAttributes & ScreenProps'.
+  Property 'loading' does not exist on type 'IntrinsicAttributes & ScreenProps'.
+src/app/laundry/driver/[id].tsx(152,13): error TS2322: Type '{ children: Element; loading: boolean; }' is not assignable to type 'IntrinsicAttributes & ScreenProps'.
+  Property 'loading' does not exist on type 'IntrinsicAttributes & ScreenProps'.
+src/app/laundry/driver/[id].tsx(164,15): error TS2322: Type '{ label: string; variant: string; color: string; }' is not assignable to type 'IntrinsicAttributes & BadgeProps'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & BadgeProps'.
+src/app/laundry/driver/[id].tsx(173,63): error TS2339: Property 'success' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver/[id].tsx(178,21): error TS2820: Type '"title2"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver/[id].tsx(205,29): error TS2339: Property 'accent' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver/[id].tsx(208,21): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver/[id].tsx(219,61): error TS2339: Property 'accent' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver/[id].tsx(228,57): error TS2339: Property 'accent' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver/[id].tsx(240,15): error TS2820: Type '"outlined"' is not assignable to type 'Variant | undefined'. Did you mean '"outline"'?
+src/app/laundry/driver/[id].tsx(249,15): error TS2820: Type '"outlined"' is not assignable to type 'Variant | undefined'. Did you mean '"outline"'?
+src/app/laundry/driver/[id].tsx(257,17): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver/[id].tsx(278,19): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver/[id].tsx(283,75): error TS2339: Property 'warning' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver/[id].tsx(292,81): error TS2339: Property 'info' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver/[id].tsx(301,81): error TS2339: Property 'info' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver/[id].tsx(316,65): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/driver/[id].tsx(331,17): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/driver/[id].tsx(366,15): error TS2322: Type '"large"' is not assignable to type 'Size | undefined'.
+src/app/laundry/driver/[id].tsx(375,15): error TS2322: Type '"large"' is not assignable to type 'Size | undefined'.
+src/app/laundry/index.tsx(100,15): error TS2322: Type '{ label: string; variant: string; color: string; }' is not assignable to type 'IntrinsicAttributes & BadgeProps'.
+  Property 'variant' does not exist on type 'IntrinsicAttributes & BadgeProps'.
+src/app/laundry/index.tsx(107,66): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/index.tsx(113,69): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/index.tsx(121,19): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/index.tsx(129,70): error TS2339: Property 'accent' does not exist on type 'ThemeContextValue'.
+src/app/laundry/index.tsx(140,59): error TS2339: Property 'textMuted' does not exist on type 'ThemeContextValue'.
+src/app/laundry/index.tsx(141,13): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/index.tsx(156,57): error TS2339: Property 'accent' does not exist on type 'ThemeContextValue'.
+src/app/laundry/index.tsx(158,19): error TS2820: Type '"title2"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/index.tsx(168,11): error TS2322: Type '"small"' is not assignable to type 'Size | undefined'.
+src/app/laundry/index.tsx(179,19): error TS2820: Type '"title2"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/index.tsx(185,19): error TS2820: Type '"title2"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/index.tsx(193,19): error TS2820: Type '"title2"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/index.tsx(201,19): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/index.tsx(230,13): error TS2322: Type '{ children: Element; loading: boolean; }' is not assignable to type 'IntrinsicAttributes & ScreenProps'.
+  Property 'loading' does not exist on type 'IntrinsicAttributes & ScreenProps'.
+src/app/laundry/new.tsx(207,62): error TS2339: Property 'accent' does not exist on type 'ThemeContextValue'.
+src/app/laundry/new.tsx(208,17): error TS2820: Type '"title2"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/new.tsx(216,17): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/new.tsx(283,15): error TS2322: Type '{ label: string; value: string; onChangeText: Dispatch<SetStateAction<string>>; keyboardType: "number-pad"; style: { flex: number; }; }' is not assignable to type 'IntrinsicAttributes & Omit<TextInputProps, "style"> & { label?: string | undefined; hint?: string | undefined; error?: string | null | undefined; ... 4 more ...; prefix?: string | undefined; }'.
+  Property 'style' does not exist on type 'IntrinsicAttributes & Omit<TextInputProps, "style"> & { label?: string | undefined; hint?: string | undefined; error?: string | null | undefined; ... 4 more ...; prefix?: string | undefined; }'.
+src/app/laundry/new.tsx(297,19): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/new.tsx(312,82): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/new.tsx(318,79): error TS2339: Property 'accent' does not exist on type 'ThemeContextValue'.
+src/app/laundry/new.tsx(332,17): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/new.tsx(383,43): error TS2339: Property 'accent' does not exist on type 'ThemeContextValue'.
+src/app/laundry/new.tsx(383,59): error TS2339: Property 'textSecondary' does not exist on type 'ThemeContextValue'.
+src/app/laundry/new.tsx(438,19): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/new.tsx(462,21): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/new.tsx(463,21): error TS2820: Type '"title3"' is not assignable to type '"title" | "body" | "caption" | "display" | "heading" | "subheading" | "bodyStrong" | "captionStrong" | "micro" | undefined'. Did you mean '"title"'?
+src/app/laundry/new.tsx(476,11): error TS2322: Type '"large"' is not assignable to type 'Size | undefined'.
+src/app/market/[id].tsx(231,20): error TS2322: Type '{ children: Element[]; visible: boolean; onClose: () => void; title: string; height: number; }' is not assignable to type 'IntrinsicAttributes & BottomSheetProps'.
+  Property 'visible' does not exist on type 'IntrinsicAttributes & BottomSheetProps'.
+src/components/forms/ApplySheet.tsx(64,18): error TS2322: Type '{ children: (Element | null)[]; visible: boolean; onClose: () => void; title: string; height: number; }' is not assignable to type 'IntrinsicAttributes & BottomSheetProps'.
+  Property 'visible' does not exist on type 'IntrinsicAttributes & BottomSheetProps'.
+src/components/forms/FiltersSheet.tsx(71,18): error TS2322: Type '{ children: Element[]; visible: boolean; onClose: () => void; title: string; height: number; }' is not assignable to type 'IntrinsicAttributes & BottomSheetProps'.
+  Property 'visible' does not exist on type 'IntrinsicAttributes & BottomSheetProps'.
+src/components/forms/PaymentSheet.tsx(110,18): error TS2322: Type '{ children: Element[]; visible: boolean; onClose: () => void; title: string; height: number; }' is not assignable to type 'IntrinsicAttributes & BottomSheetProps'.
+  Property 'visible' does not exist on type 'IntrinsicAttributes & BottomSheetProps'.
